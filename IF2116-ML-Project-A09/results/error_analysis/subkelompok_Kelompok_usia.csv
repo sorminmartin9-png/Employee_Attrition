@@ -1,0 +1,4 @@
+Kelompok usia,n,Aktual resign,Rasio ditandai resign,Recall,Precision
+≤30,77,18,0.221,0.556,0.588
+31–40,126,14,0.119,0.643,0.6
+>40,91,15,0.055,0.133,0.4

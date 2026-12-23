@@ -1,0 +1,47 @@
+Fitur,Kelompok,Turun PR-AUC,Std
+LogMonthlyIncome,Turunan M1,0.32975,0.0355
+JobLevel,Asli,0.10372,0.04097
+OverTimeFlag,G3 Beban kerja,0.07948,0.0188
+IncomePerJobLevel,G4 Karier & kompensasi,0.06714,0.01976
+OverTime,Asli,0.06706,0.01707
+MonthlyIncome,Asli,0.05005,0.02779
+NumCompaniesWorked,Asli,0.04995,0.01312
+JobInvolvement,Asli,0.04452,0.02018
+YearsInCurrentRole,Asli,0.04134,0.02287
+JobRole,Asli,0.04079,0.02668
+YearsSinceLastPromotion,Asli,0.04077,0.01828
+FrequentTravelFlag,G3 Beban kerja,0.03863,0.01503
+SatisfactionMean,G2 Kepuasan,0.03783,0.01706
+SatisfactionMin,G2 Kepuasan,0.0348,0.01731
+DistanceFromHome,Asli,0.03381,0.01792
+SingleOverTime,G3 Beban kerja,0.02862,0.014
+YearsAtCompany,Asli,0.02823,0.02008
+DistanceOverTime,G3 Beban kerja,0.02164,0.00595
+TrainingTimesLastYear,Asli,0.02162,0.00831
+YearsInRoleRatio,G4 Karier & kompensasi,0.02153,0.02227
+AvgYearsPerCompany,Turunan M1,0.01833,0.01377
+JobSatisfaction,Asli,0.0158,0.00582
+EnvironmentSatisfaction,Asli,0.01399,0.01535
+MaritalStatus,Asli,0.01121,0.012
+TotalWorkingYears,Asli,0.01089,0.00868
+BusinessTravel,Asli,0.0101,0.0073
+Age,Asli,0.00983,0.00949
+LowSatisfactionCount,G2 Kepuasan,0.00958,0.0081
+Gender,Asli,0.00848,0.00813
+DailyRate,Asli,0.00797,0.0087
+PromotionGapRatio,Turunan M1,0.00716,0.00432
+StockOptionLevel,Asli,0.00709,0.01166
+IncomePerExpYear,Turunan M1,0.00698,0.006
+RelationshipSatisfaction,Asli,0.00409,0.00492
+TenureRatio,Turunan M1,0.00315,0.00291
+WorkLifeBalance,Asli,0.00309,0.00706
+Education,Asli,0.00196,0.00264
+PerformanceRating,Asli,0.00182,0.00308
+EducationField,Asli,0.00174,0.01168
+Department,Asli,0.00144,0.00833
+YearsWithCurrManager,Asli,0.00101,0.00237
+PercentSalaryHike,Asli,0.00093,0.00572
+MonthlyRate,Asli,0.00075,0.00141
+ManagerYearsRatio,G4 Karier & kompensasi,-1e-05,0.01027
+HourlyRate,Asli,-0.00046,0.00123
+OverTimeTravel,G3 Beban kerja,-0.00142,0.00187

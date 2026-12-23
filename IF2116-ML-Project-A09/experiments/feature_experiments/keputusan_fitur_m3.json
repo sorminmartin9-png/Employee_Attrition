@@ -1,0 +1,17 @@
+{
+  "titik_awal_m2": {
+    "model": "Logistic Regression",
+    "fitur": "F5",
+    "sumber": "/tmp/if2116-ml-project-final-20261223/IF2116-ML-Project-A09/experiments/candidate_models/keputusan_m2.json"
+  },
+  "sel_key": "S0",
+  "label": "Titik awal M2 (F5)",
+  "g5": false,
+  "peer": false,
+  "aturan_penerimaan": "PR-AUC naik, ROC-AUC tidak turun, PR-AUC membaik di >= 10 dari 15 fold",
+  "protokol": {
+    "random_state": 42,
+    "repeated_cv": "5x3",
+    "data_test_dipakai": false
+  }
+}

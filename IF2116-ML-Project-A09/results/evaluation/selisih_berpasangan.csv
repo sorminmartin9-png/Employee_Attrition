@@ -1,0 +1,7 @@
+Selisih (final - pembanding),Nilai,CI 95% bawah,CI 95% atas,CI mencakup 0?,Proporsi resampel > 0
+ΔF1 vs baseline M1,0.0429,-0.0488,0.1502,ya,0.8075
+ΔRecall vs baseline M1,0.1064,0.0233,0.2059,tidak,0.9955
+ΔPrecision vs baseline M1,-0.1281,-0.275,0.0168,ya,0.0375
+ΔPR-AUC vs baseline M1,0.0036,-0.0369,0.0438,ya,0.554
+ΔF1 vs titik awal M2,-0.0263,-0.076,0.0309,ya,0.155
+ΔRecall vs titik awal M2,0.0213,0.0,0.0755,ya,0.638

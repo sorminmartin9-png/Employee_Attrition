@@ -1,0 +1,33 @@
+{
+  "project_id": "W09",
+  "kelompok": "A09",
+  "random_state": 42,
+  "split": "stratified 80:20",
+  "validasi": {
+    "cv": "Stratified 5-Fold",
+    "repeated_cv": [
+      "5x3",
+      "5x2"
+    ]
+  },
+  "urutan_notebook": [
+    "01_data_understanding",
+    "02_eda",
+    "03_preprocessing",
+    "04_baseline_model",
+    "05_candidate_models",
+    "06_advanced_experiments",
+    "07_hyperparameter_tuning",
+    "08_model_comparison",
+    "09_final_model_evaluation"
+  ],
+  "model_final": "Logistic Regression",
+  "threshold_final": 0.41,
+  "config_hash": "156b5b984a0f1de9e7291cd86a973b8c85ee29be1bfaa0ca24005475ca6219f5",
+  "versi": {
+    "python": "3.12.3",
+    "scikit-learn": "1.7.2",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}

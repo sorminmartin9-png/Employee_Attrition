@@ -1,0 +1,31 @@
+{
+  "dicatat_pada": "2026-12-23T07:08:55",
+  "config_hash": "156b5b984a0f1de9e7291cd86a973b8c85ee29be1bfaa0ca24005475ca6219f5",
+  "config": {
+    "project_id": "W09",
+    "kelompok": "A09",
+    "baseline_m1": {
+      "model": "Logistic Regression",
+      "fitur": "F1",
+      "threshold": 0.5
+    },
+    "titik_awal_m2": {
+      "model": "Logistic Regression",
+      "fitur": "F5",
+      "threshold": 0.5
+    },
+    "model_final": {
+      "model": "Logistic Regression",
+      "set_fitur_dasar": "F5",
+      "g5": false,
+      "g6_peer": false,
+      "hiperparameter": {
+        "C": 2.6373339933815254,
+        "class_weight": null,
+        "penalty": "l2"
+      },
+      "threshold": 0.41,
+      "kebijakan_threshold": "f1"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Model,Fitur,Peran,F1,Recall,Precision,ROC-AUC,ΔF1 vs baseline,Fold F1 membaik,ΔROC-AUC vs baseline,Fold ROC-AUC membaik,p F1 (Wilcoxon)
+Logistic Regression,F1,BASELINE M1,0.586 ± 0.051,0.477 ± 0.056,0.773 ± 0.091,0.844 ± 0.027,-,-,-,-,-
+Logistic Regression,F5,Kandidat,0.594 ± 0.063,0.495 ± 0.069,0.756 ± 0.093,0.849 ± 0.027,+0.008,8/15,+0.005,10/15,0.7615
+Logistic Regression,F0,Kandidat,0.543 ± 0.074,0.433 ± 0.078,0.745 ± 0.080,0.837 ± 0.030,-0.043,1/15,-0.007,1/15,0.002

@@ -1,0 +1,8 @@
+Model,Fitur,F1,Recall,Precision,ROC-AUC,F1 train,Gap F1 (train - CV),Waktu CV (detik)
+Dummy (mayoritas),Fitur asli,0.000 ± 0.000,0.000 ± 0.000,0.000 ± 0.000,0.500 ± 0.000,0.0,0.0,0.21
+Logistic Regression,Fitur asli,0.561 ± 0.098,0.442 ± 0.096,0.776 ± 0.074,0.839 ± 0.029,0.612,0.051,0.23
+LR + class_weight,Fitur asli,0.492 ± 0.034,0.737 ± 0.062,0.372 ± 0.038,0.827 ± 0.028,0.55,0.058,0.26
+KNN (k=15),Fitur asli,0.058 ± 0.077,0.032 ± 0.042,0.400 ± 0.490,0.746 ± 0.057,0.118,0.06,0.37
+Decision Tree (depth=5),Fitur asli,0.370 ± 0.085,0.305 ± 0.098,0.488 ± 0.045,0.666 ± 0.077,0.628,0.258,0.32
+Random Forest,Fitur asli,0.321 ± 0.078,0.205 ± 0.065,0.872 ± 0.138,0.815 ± 0.034,1.0,0.679,3.4
+Gradient Boosting,Fitur asli,0.451 ± 0.075,0.332 ± 0.072,0.731 ± 0.085,0.813 ± 0.016,0.897,0.445,1.94

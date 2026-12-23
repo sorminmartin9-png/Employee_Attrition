@@ -1,0 +1,5 @@
+Set,Keterangan,F1,Recall,ROC-AUC,PR-AUC,ΔPR-AUC vs S0,Fold PR-AUC membaik,ΔROC-AUC vs S0,ΔF1 vs S0,p-value
+S0,Titik awal M2 (F5),0.594,0.495,0.849,0.673,0.0,0/15,0.0,0.0,tidak dihitung (fold overlap)
+S1,S0 + G5,0.588,0.498,0.844,0.662,-0.011,4/15,-0.0052,-0.006,tidak dihitung (fold overlap)
+S2,S0 + G6,0.586,0.488,0.849,0.673,-0.0006,6/15,-0.0009,-0.0077,tidak dihitung (fold overlap)
+S3,S0 + G5 + G6,0.583,0.495,0.844,0.661,-0.0124,5/15,-0.0058,-0.0101,tidak dihitung (fold overlap)

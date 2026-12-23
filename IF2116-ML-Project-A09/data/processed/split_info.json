@@ -1,0 +1,19 @@
+{
+  "split": "stratified 80:20",
+  "random_state": 42,
+  "kolom_dikeluarkan": [
+    "Attrition",
+    "EmployeeCount",
+    "EmployeeNumber",
+    "Over18",
+    "StandardHours"
+  ],
+  "train": {
+    "baris": 1176,
+    "resign": 190
+  },
+  "test": {
+    "baris": 294,
+    "resign": 47
+  }
+}

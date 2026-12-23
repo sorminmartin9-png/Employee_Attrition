@@ -1,0 +1,7 @@
+Set,Keterangan,F1,Recall,ROC-AUC,ΔF1 vs F1,Fold F1 membaik,p (Wilcoxon),ΔROC-AUC vs F1
+F0,Fitur asli,0.543,0.433,0.837,-0.0426,1/15,0.002,-0.0071
+F1,Baseline M1 (asli + turunan M1),0.586,0.477,0.844,0.0,0/15,,0.0
+F2,F1 + G2 Kepuasan,0.586,0.486,0.847,0.0004,7/15,0.8139,0.0028
+F3,F1 + G3 Beban kerja,0.592,0.479,0.842,0.0061,9/15,0.5098,-0.0016
+F4,F1 + G4 Karier & kompensasi,0.591,0.484,0.848,0.0047,7/15,0.8139,0.0037
+F5,F1 + semua kelompok M2,0.594,0.495,0.849,0.0075,8/15,0.7615,0.0054

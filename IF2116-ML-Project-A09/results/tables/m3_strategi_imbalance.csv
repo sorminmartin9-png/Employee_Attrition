@@ -1,0 +1,7 @@
+Model,Strategi,F1,Recall,Precision,ROC-AUC,PR-AUC
+Logistic Regression,Tanpa penanganan,0.619 ± 0.086,0.526 ± 0.093,0.773 ± 0.118,0.853 ± 0.028,0.690 ± 0.041
+Logistic Regression,class_weight,0.511 ± 0.025,0.732 ± 0.081,0.394 ± 0.017,0.841 ± 0.029,0.648 ± 0.058
+Logistic Regression,RandomOverSampler,0.513 ± 0.032,0.737 ± 0.080,0.396 ± 0.026,0.837 ± 0.031,0.635 ± 0.068
+Random Forest,Tanpa penanganan,0.331 ± 0.105,0.216 ± 0.093,0.913 ± 0.129,0.811 ± 0.031,0.581 ± 0.049
+Random Forest,class_weight,0.450 ± 0.083,0.389 ± 0.102,0.557 ± 0.063,0.815 ± 0.034,0.584 ± 0.042
+Random Forest,RandomOverSampler,0.495 ± 0.079,0.458 ± 0.091,0.554 ± 0.087,0.815 ± 0.034,0.582 ± 0.047

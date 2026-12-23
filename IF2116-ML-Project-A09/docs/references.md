@@ -1,0 +1,11 @@
+# Referensi
+- Pedregosa, F. et al. (2011). Scikit-learn: Machine Learning in Python. *Journal of Machine Learning Research*, 12, 2825–2830.
+- Géron, A. *Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow* (bab Training Models, Support Vector Machines).
+- Kohavi, R. (1995). A Study of Cross-Validation and Bootstrap for Accuracy Estimation and Model Selection. *IJCAI*.
+- Davis, J. & Goadrich, M. (2006). The Relationship Between Precision-Recall and ROC Curves. *ICML*.
+- Provost, F. (2000). Machine Learning from Imbalanced Data Sets 101. *AAAI Workshop on Imbalanced Data Sets*.
+- Platt, J. (1999). Probabilistic Outputs for Support Vector Machines and Comparisons to Regularized Likelihood Methods.
+- Niculescu-Mizil, A. & Caruana, R. (2005). Predicting Good Probabilities With Supervised Learning. *ICML*.
+- Dataset: IBM HR Analytics Employee Attrition & Performance (Kaggle).
+- Dokumentasi scikit-learn: Cross-validation; Tuning the decision threshold for class prediction; Probability calibration.
+- Materi kuliah IF2116: pertemuan 9–13 (Probabilistic and Margin-Based ML; Advanced Classification; Advanced Evaluation Metrics; Hyperparameter Tuning & Model Selection).

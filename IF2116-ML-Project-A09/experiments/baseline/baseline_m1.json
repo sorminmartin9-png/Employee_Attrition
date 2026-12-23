@@ -1,0 +1,14 @@
+{
+  "model": "Logistic Regression",
+  "fitur": "F1",
+  "keterangan": "fitur asli + 5 fitur turunan M1",
+  "validasi": "Stratified 5-Fold CV",
+  "random_state": 42,
+  "threshold": 0.5,
+  "metrik_cv": {
+    "F1": 0.5889,
+    "Recall": 0.4789,
+    "Precision": 0.7748,
+    "ROC-AUC": 0.8466
+  }
+}

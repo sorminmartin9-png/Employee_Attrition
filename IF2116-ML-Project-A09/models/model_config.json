@@ -1,0 +1,19 @@
+{
+  "project_id": "W09",
+  "kelompok": "A09",
+  "model": "Logistic Regression",
+  "hiperparameter": {
+    "C": 2.6373339933815254,
+    "class_weight": null,
+    "penalty": "l2"
+  },
+  "threshold": 0.41,
+  "kebijakan_threshold": "f1",
+  "set_fitur_dasar": "F5",
+  "g5": false,
+  "g6_peer": false,
+  "dilatih_pada": "seluruh data training (1176 baris)",
+  "random_state": 42,
+  "config_hash": "156b5b984a0f1de9e7291cd86a973b8c85ee29be1bfaa0ca24005475ca6219f5",
+  "file_model": "models/final_model/model_final.joblib"
+}

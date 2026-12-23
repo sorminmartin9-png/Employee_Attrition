@@ -1,0 +1,4 @@
+MaritalStatus,n,Aktual resign,Rasio ditandai resign,Recall,Precision
+Divorced,64,4,0.031,0.0,0.0
+Married,133,18,0.075,0.333,0.6
+Single,97,25,0.258,0.6,0.6

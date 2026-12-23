@@ -1,0 +1,67 @@
+{
+  "baseline_m1": {
+    "model": "Logistic Regression",
+    "fitur": "F1",
+    "keterangan": "Baseline M1 (asli + turunan M1)"
+  },
+  "titik_awal_m2": {
+    "model": "Logistic Regression",
+    "fitur": "F5"
+  },
+  "m3": {
+    "model": "Logistic Regression",
+    "set_fitur_m3": "S0",
+    "keterangan_fitur": "Titik awal M2 (F5)",
+    "g5_dipakai": false,
+    "g6_peer_dipakai": false,
+    "hiperparameter": {
+      "C": 2.6373339933815254,
+      "class_weight": null,
+      "penalty": "l2"
+    },
+    "kebijakan_threshold": "f1",
+    "threshold_oof": 0.41,
+    "asumsi_biaya": {
+      "COST_FN": 5.0,
+      "COST_FP": 1.0,
+      "RECALL_TARGET": 0.7
+    }
+  },
+  "kelompok_fitur": {
+    "G2": [
+      "SatisfactionMean",
+      "SatisfactionMin",
+      "LowSatisfactionCount"
+    ],
+    "G3": [
+      "OverTimeFlag",
+      "SingleOverTime",
+      "FrequentTravelFlag",
+      "OverTimeTravel",
+      "DistanceOverTime"
+    ],
+    "G4": [
+      "IncomePerJobLevel",
+      "YearsInRoleRatio",
+      "ManagerYearsRatio"
+    ],
+    "G5": [
+      "ShortTenureFlag",
+      "JobHopperFlag",
+      "EarlyCareerFlag",
+      "LowSatOverTime",
+      "YoungSingle"
+    ],
+    "G6": [
+      "MonthlyIncomeVsRoleMedian",
+      "YearsAtCompanyVsRoleMedian"
+    ]
+  },
+  "protokol": {
+    "split": "stratified 80:20",
+    "random_state": 42,
+    "cv": "Stratified 5-Fold",
+    "repeated_cv": "5x3 (seleksi/ablation), 5x2 (perbandingan bertahap)",
+    "data_test_dipakai": false
+  }
+}

@@ -1,0 +1,6 @@
+Metrik (model final),Nilai,CI 95% bawah,CI 95% atas
+F1,0.5,0.3561,0.6265
+Recall,0.4468,0.3,0.5958
+Precision,0.5676,0.4,0.7317
+ROC-AUC,0.8262,0.7475,0.8906
+PR-AUC,0.5801,0.4345,0.7116

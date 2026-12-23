@@ -1,0 +1,171 @@
+{
+  "dievaluasi_pertama_pada": "2026-12-23T07:09:38",
+  "dievaluasi_pada": "2026-12-23T07:09:38",
+  "jumlah_eksekusi": 1,
+  "config_hash": "156b5b984a0f1de9e7291cd86a973b8c85ee29be1bfaa0ca24005475ca6219f5",
+  "data_test": {
+    "n": 294,
+    "resign": 47
+  },
+  "hasil": [
+    {
+      "Model": "0. Dummy (mayoritas)",
+      "Threshold": 0.5,
+      "Accuracy": 0.8401,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC-AUC": 0.5,
+      "PR-AUC": 0.1599,
+      "TP": 0,
+      "FP": 0,
+      "FN": 47,
+      "TN": 247
+    },
+    {
+      "Model": "1. Baseline M1 (thr 0,5)",
+      "Threshold": 0.5,
+      "Accuracy": 0.8707,
+      "Precision": 0.6957,
+      "Recall": 0.3404,
+      "F1": 0.4571,
+      "ROC-AUC": 0.82,
+      "PR-AUC": 0.5764,
+      "TP": 16,
+      "FP": 7,
+      "FN": 31,
+      "TN": 240
+    },
+    {
+      "Model": "2. Titik awal M2 (thr 0,5)",
+      "Threshold": 0.5,
+      "Accuracy": 0.8776,
+      "Precision": 0.6897,
+      "Recall": 0.4255,
+      "F1": 0.5263,
+      "ROC-AUC": 0.8262,
+      "PR-AUC": 0.5858,
+      "TP": 20,
+      "FP": 9,
+      "FN": 27,
+      "TN": 238
+    },
+    {
+      "Model": "3. Model M3 (thr 0,5)",
+      "Threshold": 0.5,
+      "Accuracy": 0.8776,
+      "Precision": 0.6897,
+      "Recall": 0.4255,
+      "F1": 0.5263,
+      "ROC-AUC": 0.8262,
+      "PR-AUC": 0.5801,
+      "TP": 20,
+      "FP": 9,
+      "FN": 27,
+      "TN": 238
+    },
+    {
+      "Model": "4. MODEL FINAL M3 (thr 0.41)",
+      "Threshold": 0.41,
+      "Accuracy": 0.8571,
+      "Precision": 0.5676,
+      "Recall": 0.4468,
+      "F1": 0.5,
+      "ROC-AUC": 0.8262,
+      "PR-AUC": 0.5801,
+      "TP": 21,
+      "FP": 16,
+      "FN": 26,
+      "TN": 231
+    }
+  ],
+  "ci_model_final": [
+    {
+      "Metrik (model final)": "F1",
+      "Nilai": 0.5,
+      "CI 95% bawah": 0.3561,
+      "CI 95% atas": 0.6265
+    },
+    {
+      "Metrik (model final)": "Recall",
+      "Nilai": 0.4468,
+      "CI 95% bawah": 0.3,
+      "CI 95% atas": 0.5958
+    },
+    {
+      "Metrik (model final)": "Precision",
+      "Nilai": 0.5676,
+      "CI 95% bawah": 0.4,
+      "CI 95% atas": 0.7317
+    },
+    {
+      "Metrik (model final)": "ROC-AUC",
+      "Nilai": 0.8262,
+      "CI 95% bawah": 0.7475,
+      "CI 95% atas": 0.8906
+    },
+    {
+      "Metrik (model final)": "PR-AUC",
+      "Nilai": 0.5801,
+      "CI 95% bawah": 0.4345,
+      "CI 95% atas": 0.7116
+    }
+  ],
+  "selisih_berpasangan": [
+    {
+      "Selisih (final - pembanding)": "ΔF1 vs baseline M1",
+      "Nilai": 0.0429,
+      "CI 95% bawah": -0.0488,
+      "CI 95% atas": 0.1502,
+      "CI mencakup 0?": "ya",
+      "Proporsi resampel > 0": 0.8075
+    },
+    {
+      "Selisih (final - pembanding)": "ΔRecall vs baseline M1",
+      "Nilai": 0.1064,
+      "CI 95% bawah": 0.0233,
+      "CI 95% atas": 0.2059,
+      "CI mencakup 0?": "tidak",
+      "Proporsi resampel > 0": 0.9955
+    },
+    {
+      "Selisih (final - pembanding)": "ΔPrecision vs baseline M1",
+      "Nilai": -0.1281,
+      "CI 95% bawah": -0.275,
+      "CI 95% atas": 0.0168,
+      "CI mencakup 0?": "ya",
+      "Proporsi resampel > 0": 0.0375
+    },
+    {
+      "Selisih (final - pembanding)": "ΔPR-AUC vs baseline M1",
+      "Nilai": 0.0036,
+      "CI 95% bawah": -0.0369,
+      "CI 95% atas": 0.0438,
+      "CI mencakup 0?": "ya",
+      "Proporsi resampel > 0": 0.554
+    },
+    {
+      "Selisih (final - pembanding)": "ΔF1 vs titik awal M2",
+      "Nilai": -0.0263,
+      "CI 95% bawah": -0.076,
+      "CI 95% atas": 0.0309,
+      "CI mencakup 0?": "ya",
+      "Proporsi resampel > 0": 0.155
+    },
+    {
+      "Selisih (final - pembanding)": "ΔRecall vs titik awal M2",
+      "Nilai": 0.0213,
+      "CI 95% bawah": 0.0,
+      "CI 95% atas": 0.0755,
+      "CI mencakup 0?": "ya",
+      "Proporsi resampel > 0": 0.638
+    }
+  ],
+  "bootstrap_resampel_valid": 2000,
+  "versi": {
+    "python": "3.12.3",
+    "scikit-learn": "1.7.2",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}

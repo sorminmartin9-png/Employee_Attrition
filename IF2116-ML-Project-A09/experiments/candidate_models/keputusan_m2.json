@@ -1,0 +1,38 @@
+{
+  "baseline_m1": {
+    "model": "Logistic Regression",
+    "fitur": "F1",
+    "keterangan": "Baseline M1 (asli + turunan M1)"
+  },
+  "terpilih_untuk_m3": {
+    "model": "Logistic Regression",
+    "fitur": "F5",
+    "keterangan": "F1 + semua kelompok M2"
+  },
+  "kelompok_fitur_m2": {
+    "G2": [
+      "SatisfactionMean",
+      "SatisfactionMin",
+      "LowSatisfactionCount"
+    ],
+    "G3": [
+      "OverTimeFlag",
+      "SingleOverTime",
+      "FrequentTravelFlag",
+      "OverTimeTravel",
+      "DistanceOverTime"
+    ],
+    "G4": [
+      "IncomePerJobLevel",
+      "YearsInRoleRatio",
+      "ManagerYearsRatio"
+    ]
+  },
+  "protokol": {
+    "split": "stratified 80:20",
+    "random_state": 42,
+    "cv": "Stratified 5-Fold",
+    "repeated_cv": "Stratified 5-Fold x 3",
+    "data_test_dipakai": false
+  }
+}
