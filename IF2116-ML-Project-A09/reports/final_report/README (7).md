@@ -8,4 +8,4 @@ PDF dibuat dari angka dan visualisasi pada artefak eksperimen yang tersimpan di 
 python reports/final_report/generate_report.py
 ```
 
-**Sebelum pengumpulan:** tinjau isi laporan, pastikan daftar anggota pada sampul sudah lengkap, dan ikuti format resmi mata kuliah.
+
