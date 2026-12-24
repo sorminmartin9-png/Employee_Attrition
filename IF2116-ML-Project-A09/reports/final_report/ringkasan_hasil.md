@@ -27,4 +27,4 @@ Dengan 2.000 bootstrap resamples, CI 95% model final adalah 0.3561–0.6265 untu
 - Model ini hanya untuk eksperimen akademik. Model tidak seharusnya digunakan sendiri untuk mengambil keputusan pekerjaan atau perlakuan terhadap karyawan.
 - Perbandingan final dengan data test bersifat evaluasi akhir; jangan gunakan hasil test tersebut untuk mengubah model atau threshold lalu melaporkan angka yang sama sebagai evaluasi independen.
 
-Sebelum pengumpulan, kelompok perlu melengkapi nama dan NIM anggota serta menyusun laporan PDF sesuai format mata kuliah. Informasi anggota tidak tersedia pada arsip proyek yang diterima, sehingga tidak diisi di sini.
+Laporan PDF lengkap tersedia di `laporan_final.pdf`. Sebelum pengumpulan, pastikan daftar anggota pada sampul sudah lengkap dan formatnya sesuai ketentuan mata kuliah.
